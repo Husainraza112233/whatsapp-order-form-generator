@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WhatsApp Order Form Generator — Free Cart to WhatsApp Tool</title>
+<meta name="description" content="Free WhatsApp order-form and cart generator: add products, delivery fee and customer fields, then copy a ready-made embed code or direct wa.me order link. USD + PKR, no sign-up.">
+<style>
+:root{--navy:#071426;--card:#0b1e38;--gold:#f2c14e;--txt:#eef2f7;--mut:#9fb2c9;--green:#25d366;--line:#1d3a63}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:linear-gradient(180deg,#071426,#0a1f3d);color:var(--txt);line-height:1.6}
+.wrap{max-width:1080px;margin:0 auto;padding:28px 18px 60px}
+.badge{display:inline-block;border:2px solid var(--gold);color:var(--gold);border-radius:999px;padding:4px 16px;font-weight:700;font-size:13px;letter-spacing:1px}
+h1{font-size:clamp(28px,5vw,44px);line-height:1.15;margin:16px 0 8px}h2{margin-top:38px;color:var(--gold)}
+.sub{color:var(--mut);font-size:18px;max-width:760px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:26px}@media(max-width:820px){.grid{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+label{display:block;font-weight:600;margin:14px 0 4px;font-size:14px}
+input,select,textarea{width:100%;padding:11px 12px;border-radius:10px;border:1px solid var(--line);background:#071426;color:var(--txt);font-size:15px}
+.row{display:grid;grid-template-columns:2fr 1fr 44px;gap:8px;margin-bottom:8px}
+button{cursor:pointer;border:0;border-radius:10px;padding:12px 16px;font-weight:700;font-size:15px}
+.btn-gold{background:var(--gold);color:#231a02;width:100%;margin-top:14px}
+.btn-green{background:var(--green);color:#052e16;width:100%;margin-top:14px;font-size:17px}
+.btn-ghost{background:transparent;color:var(--gold);border:1px solid var(--gold);width:100%;margin-top:10px}
+.del{background:#3a1620;color:#ff8a8a;padding:0}
+.qtyrow{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.qty{display:flex;align-items:center;gap:10px}.qty button{width:36px;height:36px;padding:0;background:#12305a;color:var(--txt);font-size:18px}
+.total{font-size:30px;font-weight:800;color:var(--gold)}
+.mut{color:var(--mut);font-size:14px}.checks label{display:inline-block;margin:8px 14px 0 0;font-weight:400}
+.checks input{width:auto}
+textarea{font-family:ui-monospace,monospace;font-size:12px;min-height:130px}
+.cta{background:#0d2b1a;border:1px solid #1e5c38;border-radius:18px;padding:26px;margin-top:40px;text-align:center}
+.cta a{display:inline-block;background:var(--green);color:#052e16;font-weight:800;padding:14px 26px;border-radius:12px;text-decoration:none;margin-top:10px}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:10px 0}
+summary{font-weight:700;cursor:pointer}
+.toggle{display:flex;gap:8px;margin-top:16px}.toggle button{background:#12305a;color:var(--mut)}.toggle button.on{background:var(--gold);color:#231a02}
+footer{color:var(--mut);text-align:center;margin-top:44px;font-size:14px}
+</style>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "WhatsApp Order Form Generator \u2014 Free Cart to WhatsApp Tool", "url": "https://husainrazaweb.com/tools/whatsapp-order-form-generator/", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Free WhatsApp order-form and cart generator: add products, delivery fee and customer fields, then copy a ready-made embed code or direct wa.me order link. USD + PKR, no sign-up.", "author": {"@type": "Person", "name": "Husain Raza", "url": "https://husainrazaweb.com"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How does a WhatsApp order form work?", "acceptedAnswer": {"@type": "Answer", "text": "Your customer picks products and quantities on your website, fills in name, phone and address, and taps one button. WhatsApp opens with the complete order already written \u2014 items, delivery fee, total and customer details \u2014 and they just press send. You receive a clean, structured order instead of twenty back-and-forth messages asking for the address."}}, {"@type": "Question", "name": "Do I need a plugin or a monthly subscription?", "acceptedAnswer": {"@type": "Answer", "text": "No. This generator creates a small self-contained piece of HTML and JavaScript that you paste into any page. There is no plugin to install, no account to create and no monthly fee. The order itself travels through WhatsApp's official wa.me link, which is free."}}, {"@type": "Question", "name": "Does it work for cash on delivery (COD)?", "acceptedAnswer": {"@type": "Answer", "text": "Yes \u2014 it is built for COD selling. The form collects the phone number and full delivery address up front, shows the delivery fee and total before the customer sends, and supports free delivery above an order value. Clean address and phone data means fewer failed confirmations and fewer returned parcels (RTO)."}}, {"@type": "Question", "name": "Can I use it on WordPress or Shopify?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. On WordPress, paste the embed code into a Custom HTML block. On Shopify, add it through a Custom Liquid section. It also works on plain HTML sites, landing pages and link-in-bio pages. The direct WhatsApp link version works in your Instagram bio, Facebook ads and printed packaging."}}, {"@type": "Question", "name": "Which currency should I use, USD or PKR?", "acceptedAnswer": {"@type": "Answer", "text": "Use the currency your customers think in. The Pakistan version defaults to PKR with local example prices and delivery fees; the international version defaults to USD. Both pages include a USD/PKR toggle (1 USD = 280 PKR) so you can switch any time \u2014 prices convert automatically."}}, {"@type": "Question", "name": "Is my customer data stored anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. Everything runs in the customer's browser. Nothing is sent to a server, stored in a database or shared with anyone \u2014 the only place the order goes is your WhatsApp chat when the customer presses send."}}]}]</script>
+</head>
+<body><div class="wrap">
+<span class="badge">FREE TOOL · NO SIGN-UP</span>
+<h1>WhatsApp Order-Form / Cart Generator</h1>
+<p class="sub">Turn any web page into a WhatsApp checkout. Add your products, set delivery, copy the embed code — customers send one complete, structured order straight to your WhatsApp.</p>
+<div class="toggle"><button id="curUSD" onclick="setCur('USD')">USD $</button><button id="curPKR" onclick="setCur('PKR')">PKR Rs</button></div>
+
+<div class="grid">
+<div class="card">
+<h2 style="margin-top:0">1 · Your shop settings</h2>
+<label>Business name</label><input id="biz" value="Your Store">
+<label>Your WhatsApp number (with country code)</label><input id="wa" value="15551234567" placeholder="e.g. 923254127185">
+<label>Products — name and price</label>
+<div id="products"></div>
+<button class="btn-ghost" onclick="addProduct('',0)">+ Add product</button>
+<label>Delivery fee ($)</label><input id="delivery" type="number" min="0" value="5">
+<label>Free delivery above ($, 0 = never)</label><input id="freeAbove" type="number" min="0" value="50">
+<label>Order greeting message</label><input id="greet" value="Assalam-o-Alaikum! I want to place an order:">
+<div class="checks">
+<label><input type="checkbox" id="fName" checked> Name</label>
+<label><input type="checkbox" id="fPhone" checked> Phone</label>
+<label><input type="checkbox" id="fAddress" checked> Address</label>
+<label><input type="checkbox" id="fCity" checked> City</label>
+<label><input type="checkbox" id="fNotes" checked> Notes</label>
+</div>
+</div>
+
+<div class="card">
+<h2 style="margin-top:0">2 · Live order-form preview</h2>
+<div id="preview"></div>
+<div id="custFields"></div>
+<p class="mut" style="margin:16px 0 0">Subtotal: <span id="subtotal">—</span> · Delivery: <span id="delOut">—</span></p>
+<div class="total" id="grand">—</div>
+<button class="btn-green" onclick="orderNow()">Order on WhatsApp</button>
+<p class="mut">This is exactly what your customer sees. Quantities, totals and the WhatsApp message update live.</p>
+</div>
+</div>
+
+<div class="card" style="margin-top:20px">
+<h2 style="margin-top:0">3 · Put it on your website</h2>
+<p class="mut">Copy this ready-made order form and paste it into any page of your website — WordPress, Shopify custom liquid, plain HTML, anywhere. It is fully self-contained: no plugin, no monthly fee, and every order lands in your WhatsApp with the full cart, customer details and total already written out.</p>
+<textarea id="embed" readonly></textarea>
+<button class="btn-gold" onclick="copyText('embed',this)">Copy embed code</button>
+<label>Or share a direct WhatsApp order link (for Instagram bio, ads, packaging)</label>
+<input id="directLink" readonly>
+<button class="btn-ghost" onclick="copyText('directLink',this)">Copy direct link</button>
+</div>
+
+
+<h2>Why WhatsApp orders beat a checkout nobody finishes</h2>
+<p>Most small brands do not lose sales on price — they lose them in the gap between "I want this" and a completed checkout. A full e-commerce checkout asks a first-time buyer to create an account, trust a payment page and type card details into a store they found on Instagram ten minutes ago. WhatsApp removes every one of those steps. The customer already has the app open, already trusts it, and already talks to businesses there. A WhatsApp order form keeps that simplicity but removes the chaos: instead of "price?", "delivery charges?", "address bhej dein" across fifteen messages, the customer builds the cart on your page and sends one complete, structured order — products, quantities, delivery fee, total, name, phone, address and city.</p>
+<p>That structure is where the money is. Cash-on-delivery sellers know that incomplete addresses and wrong phone numbers are the top cause of failed confirmations and returned parcels. When the form collects the full address and phone before the chat even starts, your confirmation call becomes a thirty-second "yes, dispatch it" instead of an interrogation. Delivery fees shown up front kill the most common reason customers refuse a parcel at the door — "delivery charges zyada hain, mujhe bataya nahi tha." And a free-delivery threshold quietly lifts average order value, because customers add one more item to cross it.</p>
+<h2>What this generator gives you</h2>
+<p>Enter your business name, WhatsApp number and products with prices. Set your delivery fee and an optional free-delivery threshold. Choose which customer fields to collect. The live preview on the right is exactly what your customer will see, with working quantity buttons and a running total. Then copy the embed code into any page of your website — WordPress Custom HTML block, Shopify Custom Liquid section, or plain HTML — or share the direct WhatsApp order link in your Instagram bio, Facebook ads, stories and packaging inserts. The generated form is fully self-contained: no plugin, no subscription, no database, and no customer data stored anywhere. Orders arrive in your WhatsApp, formatted and ready to confirm and dispatch.</p>
+<p>Selling in Pakistan? Use the Pakistan version of this tool — it defaults to PKR with realistic local prices and delivery fees. Selling internationally, or pricing in dollars? This page defaults to USD, and the toggle converts everything at 1 USD = 280 PKR. Either way, when order volume outgrows manual chats, the next step is a proper store website with catalogue, COD confirmation and AI customer support answering on WhatsApp around the clock — that is exactly what Husain Raza builds. Use the quote button below and send your product list; you will get an exact price, not a sales call.</p>
+
+
+<h2>Frequently asked questions</h2>
+<details><summary>How does a WhatsApp order form work?</summary><p>Your customer picks products and quantities on your website, fills in name, phone and address, and taps one button. WhatsApp opens with the complete order already written — items, delivery fee, total and customer details — and they just press send. You receive a clean, structured order instead of twenty back-and-forth messages asking for the address.</p></details>
+<details><summary>Do I need a plugin or a monthly subscription?</summary><p>No. This generator creates a small self-contained piece of HTML and JavaScript that you paste into any page. There is no plugin to install, no account to create and no monthly fee. The order itself travels through WhatsApp's official wa.me link, which is free.</p></details>
+<details><summary>Does it work for cash on delivery (COD)?</summary><p>Yes — it is built for COD selling. The form collects the phone number and full delivery address up front, shows the delivery fee and total before the customer sends, and supports free delivery above an order value. Clean address and phone data means fewer failed confirmations and fewer returned parcels (RTO).</p></details>
+<details><summary>Can I use it on WordPress or Shopify?</summary><p>Yes. On WordPress, paste the embed code into a Custom HTML block. On Shopify, add it through a Custom Liquid section. It also works on plain HTML sites, landing pages and link-in-bio pages. The direct WhatsApp link version works in your Instagram bio, Facebook ads and printed packaging.</p></details>
+<details><summary>Which currency should I use, USD or PKR?</summary><p>Use the currency your customers think in. The Pakistan version defaults to PKR with local example prices and delivery fees; the international version defaults to USD. Both pages include a USD/PKR toggle (1 USD = 280 PKR) so you can switch any time — prices convert automatically.</p></details>
+<details><summary>Is my customer data stored anywhere?</summary><p>No. Everything runs in the customer's browser. Nothing is sent to a server, stored in a database or shared with anyone — the only place the order goes is your WhatsApp chat when the customer presses send.</p></details>
+
+<div class="cta">
+<h2 style="margin-top:0;color:var(--txt)">Want this built into a full online store?</h2>
+<p class="mut">A WhatsApp order form is a great start. When you are ready for a proper store website with catalogue, COD confirmation and AI customer support, Husain Raza builds it end to end — 5+ years, 30+ projects, based in Lahore, working worldwide.</p>
+<a href="https://wa.me/923254127185?text=Hi%20Husain%2C%20I%20used%20your%20WhatsApp%20Order-Form%20Generator%20and%20want%20a%20quote%20for%20my%20store%20website.">Get an exact quote on WhatsApp</a>
+</div>
+<footer>Free tool by <a style="color:var(--gold)" href="https://husainrazaweb.com">Husain Raza Web</a> · husainrazaweb.com · Client-side only — nothing you type leaves your browser.</footer>
+</div>
+<script>
+var CUR='USD', RATE=280, qtys=[];
+var DEFAULTS=[["Premium Cotton T-Shirt", 25], ["Wireless Earbuds", 49], ["Leather Wallet", 35]];
+function fmt(n){ if(CUR==='PKR') return 'PKR '+Math.round(n).toLocaleString('en-PK'); return '$'+n.toFixed(2); }
+function sym(){ return CUR==='PKR'?'PKR':'$'; }
+function setCur(c){ if(c===CUR) return;
+  // convert product prices + fees between currencies
+  var f = c==='PKR'?RATE:1/RATE;
+  document.querySelectorAll('.p-price').forEach(function(el){ el.value=Math.round(parseFloat(el.value||0)*f*100)/100; });
+  ['delivery','freeAbove'].forEach(function(id){ var el=document.getElementById(id); el.value=Math.round(parseFloat(el.value||0)*f); });
+  CUR=c; render();
+}
+function addProduct(name,price){
+  var d=document.createElement('div'); d.className='row';
+  d.innerHTML='<input class="p-name" placeholder="Product name"><input class="p-price" type="number" min="0" placeholder="Price"><button class="del" title="Remove">×</button>';
+  d.querySelector('.p-name').value=name; d.querySelector('.p-price').value=price;
+  d.querySelector('.del').onclick=function(){ d.remove(); render(); };
+  d.querySelectorAll('input').forEach(function(el){ el.oninput=render; });
+  document.getElementById('products').appendChild(d); render();
+}
+function getProducts(){
+  var out=[]; document.querySelectorAll('#products .row').forEach(function(r){
+    var n=r.querySelector('.p-name').value.trim(), p=parseFloat(r.querySelector('.p-price').value)||0;
+    if(n) out.push({name:n,price:p});
+  }); return out;
+}
+function totals(){
+  var prods=getProducts(), sub=0, items=[];
+  prods.forEach(function(p,i){ var q=qtys[i]||0; if(q>0){ sub+=p.price*q; items.push({name:p.name,price:p.price,qty:q,line:p.price*q}); } });
+  var fee=parseFloat(document.getElementById('delivery').value)||0;
+  var free=parseFloat(document.getElementById('freeAbove').value)||0;
+  var del=(sub===0||(free>0&&sub>=free))?0:fee;
+  return {items:items,sub:sub,del:del,grand:sub+del};
+}
+function field(id,label,ph){ return document.getElementById(id).checked ? '<label>'+label+'</label><input id="c_'+id+'" placeholder="'+ph+'">' : ''; }
+function render(){
+  document.getElementById('curUSD').className=CUR==='USD'?'on':'';
+  document.getElementById('curPKR').className=CUR==='PKR'?'on':'';
+  var prods=getProducts(), pv=document.getElementById('preview'); pv.innerHTML='';
+  prods.forEach(function(p,i){
+    if(qtys[i]===undefined) qtys[i]= i===0?1:0;
+    var r=document.createElement('div'); r.className='qtyrow';
+    r.innerHTML='<div><strong></strong><div class="mut">'+fmt(p.price)+'</div></div><div class="qty"><button>−</button><strong>'+qtys[i]+'</strong><button>+</button></div>';
+    r.querySelector('strong').textContent=p.name;
+    var b=r.querySelectorAll('button');
+    b[0].onclick=function(){ qtys[i]=Math.max(0,qtys[i]-1); render(); };
+    b[1].onclick=function(){ qtys[i]=Math.min(99,qtys[i]+1); render(); };
+    pv.appendChild(r);
+  });
+  // preserve customer field values
+  var saved={}; ['fName','fPhone','fAddress','fCity','fNotes'].forEach(function(id){ var el=document.getElementById('c_'+id); if(el) saved[id]=el.value; });
+  document.getElementById('custFields').innerHTML =
+    field('fName','Your name','e.g. Ahmed Khan')+field('fPhone','Phone number','e.g. 0300 1234567')+
+    field('fAddress','Delivery address','House, street, area')+field('fCity','City','e.g. Lahore')+
+    field('fNotes','Notes (optional)','Size, colour, timing…');
+  Object.keys(saved).forEach(function(id){ var el=document.getElementById('c_'+id); if(el) el.value=saved[id]; });
+  var t=totals();
+  document.getElementById('subtotal').textContent=fmt(t.sub);
+  document.getElementById('delOut').textContent=t.del===0?'FREE':fmt(t.del);
+  document.getElementById('grand').textContent=fmt(t.grand);
+  buildOutputs(prods);
+}
+function orderMessage(){
+  var t=totals(), lines=[document.getElementById('greet').value,'','*Order — '+document.getElementById('biz').value+'*'];
+  t.items.forEach(function(it){ lines.push('• '+it.name+' x'+it.qty+' — '+fmt(it.line)); });
+  lines.push('Subtotal: '+fmt(t.sub)); lines.push('Delivery: '+(t.del===0?'FREE':fmt(t.del)));
+  lines.push('*Total: '+fmt(t.grand)+'*','');
+  [['fName','Name'],['fPhone','Phone'],['fAddress','Address'],['fCity','City'],['fNotes','Notes']].forEach(function(pair){
+    var el=document.getElementById('c_'+pair[0]); if(el&&el.value.trim()) lines.push(pair[1]+': '+el.value.trim());
+  });
+  return lines.join('\n');
+}
+function waNumber(){ return document.getElementById('wa').value.replace(/[^0-9]/g,''); }
+function orderNow(){
+  var t=totals(); if(t.items.length===0){ alert('Please add at least one item.'); return; }
+  window.open('https://wa.me/'+waNumber()+'?text='+encodeURIComponent(orderMessage()),'_blank');
+}
+function buildOutputs(prods){
+  var cfg={biz:document.getElementById('biz').value,wa:waNumber(),cur:CUR,products:prods,
+    delivery:parseFloat(document.getElementById('delivery').value)||0,
+    freeAbove:parseFloat(document.getElementById('freeAbove').value)||0,
+    greet:document.getElementById('greet').value,
+    fields:['fName','fPhone','fAddress','fCity','fNotes'].filter(function(id){return document.getElementById(id).checked;})};
+  var snippet='<!-- WhatsApp Order Form by husainrazaweb.com -->\n<div id="wa-order-form"></div>\n<script>\nvar WA_CFG='+JSON.stringify(cfg)+';\n'
+    +'(function(){var c=WA_CFG,q=c.products.map(function(p,i){return i===0?1:0});'
+    +'function f(n){return c.cur==="PKR"?"PKR "+Math.round(n).toLocaleString():"$"+n.toFixed(2)}'
+    +'var el=document.getElementById("wa-order-form");'
+    +'function draw(){var sub=0,h="<h3>Order from "+c.biz+"</h3>";'
+    +'c.products.forEach(function(p,i){sub+=p.price*q[i];h+="<div style=\\"display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid #ddd\\"><span>"+p.name+" — "+f(p.price)+"</span><span><button data-i="+i+" data-d=-1>−</button> <b>"+q[i]+"</b> <button data-i="+i+" data-d=1>+</button></span></div>"});'
+    +'var del=(sub===0||(c.freeAbove>0&&sub>=c.freeAbove))?0:c.delivery;'
+    +'h+="<p>Delivery: "+(del===0?"FREE":f(del))+"</p><h3>Total: "+f(sub+del)+"</h3>";'
+    +'var labels={fName:"Your name",fPhone:"Phone number",fAddress:"Delivery address",fCity:"City",fNotes:"Notes (optional)"};'
+    +'c.fields.forEach(function(id){h+="<label style=\\"display:block;margin:10px 0 4px\\">"+labels[id]+"</label><input id=\\"waf_"+id+"\\" style=\\"width:100%;padding:10px\\">"});'
+    +'h+="<button id=\\"waf_go\\" style=\\"width:100%;margin-top:14px;padding:14px;background:#25d366;border:0;border-radius:10px;font-weight:700;font-size:16px\\">Order on WhatsApp</button>";'
+    +'var vals={};c.fields.forEach(function(id){var e=document.getElementById("waf_"+id);if(e)vals[id]=e.value});'
+    +'el.innerHTML=h;c.fields.forEach(function(id){if(vals[id])document.getElementById("waf_"+id).value=vals[id]});'
+    +'el.querySelectorAll("button[data-i]").forEach(function(b){b.onclick=function(){var i=+b.dataset.i;q[i]=Math.max(0,Math.min(99,q[i]+ +b.dataset.d));draw()}});'
+    +'document.getElementById("waf_go").onclick=function(){var lines=[c.greet,"","*Order — "+c.biz+"*"],s=0;'
+    +'c.products.forEach(function(p,i){if(q[i]>0){s+=p.price*q[i];lines.push("• "+p.name+" x"+q[i]+" — "+f(p.price*q[i]))}});'
+    +'if(s===0){alert("Please add at least one item.");return}'
+    +'var d=(c.freeAbove>0&&s>=c.freeAbove)?0:c.delivery;'
+    +'lines.push("Subtotal: "+f(s),"Delivery: "+(d===0?"FREE":f(d)),"*Total: "+f(s+d)+"*","");'
+    +'var L={fName:"Name",fPhone:"Phone",fAddress:"Address",fCity:"City",fNotes:"Notes"};'
+    +'c.fields.forEach(function(id){var v=document.getElementById("waf_"+id).value.trim();if(v)lines.push(L[id]+": "+v)});'
+    +'window.open("https://wa.me/"+c.wa+"?text="+encodeURIComponent(lines.join("\\n"))," _blank".trim())};}'
+    +'draw()})();\n<\/script>';
+  document.getElementById('embed').value=snippet;
+  var t=totals();
+  document.getElementById('directLink').value='https://wa.me/'+waNumber()+'?text='+encodeURIComponent(orderMessage());
+}
+function copyText(id,btn){
+  var el=document.getElementById(id); el.select();
+  navigator.clipboard.writeText(el.value).then(function(){ var o=btn.textContent; btn.textContent='Copied ✓'; setTimeout(function(){btn.textContent=o;},1600); });
+}
+['biz','wa','delivery','freeAbove','greet','fName','fPhone','fAddress','fCity','fNotes'].forEach(function(id){
+  document.getElementById(id).addEventListener('input',render);
+  document.getElementById(id).addEventListener('change',render);
+});
+DEFAULTS.forEach(function(p){ addProduct(p[0],p[1]); });
+render();
+</script>
+</body></html>
